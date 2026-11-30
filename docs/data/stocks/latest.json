@@ -3,35 +3,35 @@
     "id": "8001-t",
     "target": "伊藤忠商事",
     "url": "https://finance.yahoo.com/quote/8001.T",
-    "content": "JPY 2273.0（2026-11-26 終値）",
-    "checked_at": "2026-11-27T17:36:08.191368+00:00"
+    "content": "JPY 2305.5（2026-11-27 終値）",
+    "checked_at": "2026-11-30T20:27:20.415206+00:00"
   },
   {
     "id": "8058-t",
     "target": "三菱商事",
     "url": "https://finance.yahoo.com/quote/8058.T",
-    "content": "JPY 5050.0（2026-11-26 終値）",
-    "checked_at": "2026-11-27T17:36:08.296372+00:00"
+    "content": "JPY 5155.0（2026-11-27 終値）",
+    "checked_at": "2026-11-30T20:27:20.557414+00:00"
   },
   {
     "id": "8031-t",
     "target": "三井物産",
     "url": "https://finance.yahoo.com/quote/8031.T",
-    "content": "JPY 4595.0（2026-11-26 終値）",
-    "checked_at": "2026-11-27T17:36:08.396895+00:00"
+    "content": "JPY 4688.0（2026-11-27 終値）",
+    "checked_at": "2026-11-30T20:27:20.649147+00:00"
   },
   {
     "id": "8053-t",
     "target": "住友商事",
     "url": "https://finance.yahoo.com/quote/8053.T",
-    "content": "JPY 1530.5（2026-11-26 終値）",
-    "checked_at": "2026-11-27T17:36:08.517391+00:00"
+    "content": "JPY 1594.5（2026-11-27 終値）",
+    "checked_at": "2026-11-30T20:27:20.735207+00:00"
   },
   {
     "id": "8002-t",
     "target": "丸紅",
     "url": "https://finance.yahoo.com/quote/8002.T",
-    "content": "JPY 4512.0（2026-11-26 終値）",
-    "checked_at": "2026-11-27T17:36:08.617298+00:00"
+    "content": "JPY 4649.0（2026-11-27 終値）",
+    "checked_at": "2026-11-30T20:27:20.816410+00:00"
   }
 ]
