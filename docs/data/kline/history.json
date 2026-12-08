@@ -361,5 +361,16 @@
       "高値圏で陰包陽（弱気の包み足）が出現"
     ],
     "stop_loss_label": null
+  },
+  {
+    "target": "ハイディーラオ",
+    "url": "https://finance.yahoo.com/quote/6862.HK",
+    "changed_at": "2026-12-08T19:46:33.598807+00:00",
+    "action": "buy",
+    "price_label": "HKD 9.9（2026-12-07 終値）",
+    "reasons": [
+      "安値圏で陽包陰（強気の包み足）が出現"
+    ],
+    "stop_loss_label": "HKD 9.4（2026-12-07 終値）"
   }
 ]
