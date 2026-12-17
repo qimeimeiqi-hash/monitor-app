@@ -383,5 +383,16 @@
       "高値圏で陰包陽（弱気の包み足）が出現"
     ],
     "stop_loss_label": null
+  },
+  {
+    "target": "伊藤忠商事",
+    "url": "https://finance.yahoo.com/quote/8001.T",
+    "changed_at": "2026-12-17T14:37:18.500876+00:00",
+    "action": "buy",
+    "price_label": "JPY 2214.0（2026-12-17 終値）",
+    "reasons": [
+      "安値圏で鎚子線が出現（下値支持が強い）"
+    ],
+    "stop_loss_label": "JPY 2191.5（2026-12-17 終値）"
   }
 ]
