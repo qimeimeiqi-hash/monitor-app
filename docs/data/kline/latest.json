@@ -4,62 +4,62 @@
     "target": "伊藤忠商事",
     "url": "https://finance.yahoo.com/quote/8001.T",
     "content": "トレンド: 上昇 ／ JPY 2393.0（2026-12-30 終値）",
-    "checked_at": "2026-12-31T15:45:07.412407+00:00"
+    "checked_at": "2027-01-01T16:04:13.765507+00:00"
   },
   {
     "id": "8058-t",
     "target": "三菱商事",
     "url": "https://finance.yahoo.com/quote/8058.T",
     "content": "トレンド: レンジ ／ JPY 5283.0（2026-12-30 終値）",
-    "checked_at": "2026-12-31T15:45:07.553663+00:00"
+    "checked_at": "2027-01-01T16:04:13.962856+00:00"
   },
   {
     "id": "8031-t",
     "target": "三井物産",
     "url": "https://finance.yahoo.com/quote/8031.T",
     "content": "トレンド: レンジ ／ JPY 4966.0（2026-12-30 終値）",
-    "checked_at": "2026-12-31T15:45:07.656555+00:00"
+    "checked_at": "2027-01-01T16:04:14.099013+00:00"
   },
   {
     "id": "8053-t",
     "target": "住友商事",
     "url": "https://finance.yahoo.com/quote/8053.T",
     "content": "トレンド: レンジ ／ JPY 1723.5（2026-12-30 終値）",
-    "checked_at": "2026-12-31T15:45:07.760377+00:00"
+    "checked_at": "2027-01-01T16:04:14.235088+00:00"
   },
   {
     "id": "8002-t",
     "target": "丸紅",
     "url": "https://finance.yahoo.com/quote/8002.T",
     "content": "トレンド: レンジ ／ JPY 4784.0（2026-12-30 終値）",
-    "checked_at": "2026-12-31T15:45:07.868212+00:00"
+    "checked_at": "2027-01-01T16:04:14.374057+00:00"
   },
   {
     "id": "acn",
     "target": "アクセンチュア",
     "url": "https://finance.yahoo.com/quote/ACN",
-    "content": "トレンド: レンジ ／ USD 231.7（2026-12-31 終値）",
-    "checked_at": "2026-12-31T15:45:07.967403+00:00"
+    "content": "トレンド: レンジ ／ USD 234.0（2026-12-31 終値）",
+    "checked_at": "2027-01-01T16:04:14.504915+00:00"
   },
   {
     "id": "6862-hk",
     "target": "ハイディーラオ",
     "url": "https://finance.yahoo.com/quote/6862.HK",
     "content": "トレンド: 上昇 ／ HKD 11.2（2026-12-31 終値）",
-    "checked_at": "2026-12-31T15:45:08.060533+00:00"
+    "checked_at": "2027-01-01T16:04:14.702069+00:00"
   },
   {
     "id": "googl",
     "target": "アルファベット（グーグル）",
     "url": "https://finance.yahoo.com/quote/GOOGL",
-    "content": "トレンド: 下降 ／ USD 279.5（2026-12-31 終値）",
-    "checked_at": "2026-12-31T15:45:08.176053+00:00"
+    "content": "トレンド: 下降 ／ USD 281.2（2026-12-31 終値）",
+    "checked_at": "2027-01-01T16:04:14.831410+00:00"
   },
   {
     "id": "nvda",
     "target": "エヌビディア",
     "url": "https://finance.yahoo.com/quote/NVDA",
-    "content": "トレンド: レンジ ／ USD 135.2（2026-12-31 終値）",
-    "checked_at": "2026-12-31T15:45:08.266371+00:00"
+    "content": "トレンド: レンジ ／ USD 134.9（2026-12-31 終値）",
+    "checked_at": "2027-01-01T16:04:14.971021+00:00"
   }
 ]
